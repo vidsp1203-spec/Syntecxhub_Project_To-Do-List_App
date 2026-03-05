@@ -1,0 +1,102 @@
+/* Use clean system fonts */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #6db3b4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Card container */
+.todo-container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #614545;
+}
+
+/* Input + Button */
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+#addBtn {
+  padding: 12px 16px;
+  border: none;
+  background: #adb3ba;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background 0.3s ease;
+}
+
+#addBtn:hover {
+  background: #79b3b4;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: #fafafa;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s ease;
+}
+
+li:hover {
+  background: #f0f0f0;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Action buttons */
+.action-btns {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 20px;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.2);
+}
